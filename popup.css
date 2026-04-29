@@ -42,18 +42,12 @@ a {
   align-items: center;
 }
 
-.brand-mark {
-  display: grid;
+.brand-logo {
   width: 48px;
   height: 48px;
-  place-items: center;
   border-radius: 14px;
-  background: linear-gradient(145deg, #201512, #4f2211);
-  color: #fff5ed;
-  font-size: 15px;
-  font-weight: 800;
-  letter-spacing: 0;
   box-shadow: 0 10px 24px rgba(47, 25, 15, 0.18);
+  display: block;
 }
 
 .eyebrow {
